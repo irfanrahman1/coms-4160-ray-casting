@@ -8,7 +8,11 @@ bool TriangleSoup::intersect(
 {
   ////////////////////////////////////////////////////////////////////////////
   // Replace with your code here:
-  return false;
+  int which_triangle;
+
+  bool did_hit = first_hit(ray, min_t, triangles, which_triangle, t, n);
+
+  return did_hit;
   ////////////////////////////////////////////////////////////////////////////
 }
 
