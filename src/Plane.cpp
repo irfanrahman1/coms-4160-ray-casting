@@ -12,14 +12,14 @@ bool Plane::intersect(
   double bottom = normal.dot(d);
 
   if(bottom == 0) {
-    return false;
+      return false;
   }
 
   double top = normal.dot(point - e);
   double answer_t = top / bottom;
 
   if(answer_t < min_t) {
-    return false;
+      return false;
   }
 
   t = answer_t;

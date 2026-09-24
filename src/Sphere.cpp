@@ -16,20 +16,20 @@ bool Sphere::intersect(
   double discriminant = b * b - 4.0 * a * c;
 
   if(discriminant < 0) {
-    return false;
+      return false;
   }
 
   double t1 = (-b - sqrt(discriminant)) / (2.0 * a);
   double t2 = (-b + sqrt(discriminant)) / (2.0 * a);
 
   if(t1 >= min_t) {
-    t = t1;
+      t = t1;
   }
   else if(t2 >= min_t) {
-    t = t2;
+      t = t2;
   }
   else {
-    return false;
+      return false;
   }
 
   Eigen::Vector3d p = e + t * d;

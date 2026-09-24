@@ -20,11 +20,11 @@ bool first_hit(
       if(did_hit) {
           if(!hit_something || current_t < t) {
               hit_something = true;
-        t = current_t;
-        n = current_n;
-        hit_id = k;
+              t = current_t;
+              n = current_n;
+              hit_id = k;
+          }
       }
-    }
   }
 
   return hit_something;

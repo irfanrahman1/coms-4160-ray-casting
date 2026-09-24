@@ -31,17 +31,17 @@ bool Triangle::intersect(
   double answer_t = answer(2);
 
   if(beta < 0) {
-    return false;
+      return false;
   }
   if(gamma < 0) {
-    return false;
+      return false;
   }
   if(beta + gamma > 1) {
-    return false;
+      return false;
   }
 
   if(answer_t < min_t) {
-    return false;
+      return false;
   }
 
   t = answer_t;
